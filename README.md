@@ -183,3 +183,5 @@ You can read more about Yearn Finance on our documentation [webpage](https://doc
 ## Discussion
 
 For questions not covered in the docs, please visit [our Discord server](http://discord.yearn.finance).
+<br>## Welcome to Yield Farming<br>Yearn's vaults auto-optimize DeFi yields—new contributors, start with the Strategy tutorial for your first vault. Tip: Use yvUSDC for stable farming! 
+
